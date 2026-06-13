@@ -72,9 +72,4 @@ This repository serves as a prerequisite study for further research-oriented imp
 
 ---
 
-## Author
 
-**Poojitha**
-
-Electronics and Communication Engineering
-Interested in Digital Design, VLSI, Embedded Systems, and FPGA-Based Hardware Acceleration.
